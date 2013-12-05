@@ -6,7 +6,7 @@ An authorization method is a schema the client application uses to gain access t
 
 Previously, in a [blog post](http://googleadsdeveloper.blogspot.com/2012/08/oauth-in-ads-apis.html) we've covered general aspects of OAuth2.0 authorization and its benefits. This article will focus on using these methods within the [official Perl client library](http://code.google.com/p/google-api-adwords-perl/).
 
-#Creating an application identifier
+##Creating an application identifier
 
 In order to use the OAuth2.0 authorization with Google services, you need to create an application identifier and secret (also known as client ID and client secret).
 
@@ -31,7 +31,7 @@ All required settings can be configured via the relevant API configuration file 
 
 For the different flows of using OAuth2 there are 2 main ways to configure the library. The primary way of configuring your application to use OAuth2 is the [Web/Installed Applications](#WebInstalledApplications). Otherwise there is the [Service Accounts](#ServiceAccounts) flow of configuring your application.
 
-##<a name="WebInstalledApplications"></a>Web/Installed Applications
+###<a name="WebInstalledApplications"></a>Web/Installed Applications
 
 For general information on the [web application flow](https://developers.google.com/accounts/docs/OAuth2WebServer) or the  installed application flow, please see the [OAuth2 Documentation](https://developers.google.com/accounts/docs/OAuth2InstalledApp).
 
@@ -49,7 +49,7 @@ oAuth2ClientSecret=INSERT_OAUTH_CLIENT_SECRET_HERE
 There is a recommended parameter, the `oAuth2RefreshToken`, but we recommend running the [generate\_offline\_credentials.pl example](https://github.com/googleads/googleads-perl-lib/blob/master/examples/oauth/generate_offline_credentials.pl) to get the correct value. See the [OAuth2.0](https://developers.google.com/accounts/docs/OAuth2InstalledApp) documentation for more details.
 
 
-##Running the generate_offline_credentials.pl example
+###Running the generate_offline_credentials.pl example
 
 Each of our [client libraries](https://developers.google.com/adwords/api/docs/clientlibraries) provides a simple example of how to execute a request with OAuth2.0 authentication. For Perl see the [generate\_offline\_credentials.pl example](https://github.com/googleads/googleads-perl-lib/blob/master/examples/oauth/generate_offline_credentials.pl). The example requires **Installed App** application type client identification.
 
@@ -59,7 +59,7 @@ Provided the configuration file was set up correctly, you will get an authentica
 
 Once you type (or copy) the verification string back to the example, you should see the query result. With this result, you should be able to update your [adwords.properties](https://github.com/googleads/googleads-perl-lib/blob/master/adwords.properties#L64) with the correct `oAuth2RefreshToken`.
 
-##<a name="ServiceAccounts"></a>Service Accounts
+###<a name="ServiceAccounts"></a>Service Accounts
 
 For general information on the service accounts flow, please see the [OAuth2 Documentation](https://developers.google.com/accounts/docs/OAuth2ServiceAccount).
 
