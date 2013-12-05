@@ -29,9 +29,9 @@ The Client ID and secret values are the parameters you will need in the next ste
 
 All required settings can be configured via the relevant API configuration file [adwords.properties](https://github.com/googleads/googleads-perl-lib/blob/master/adwords.properties). You can also set them on the OAuth2 Handler, as is demonstrated in the [generate\_offline\_credentials.pl example](https://github.com/googleads/googleads-perl-lib/blob/master/examples/oauth/generate_offline_credentials.pl) .
 
-For the different flows of using OAuth2 there are 2 main ways to configure the library. The primary way of configuring your application to use OAuth2 is the [#Web/Installed_Applications Web/Installed Applications]. Otherwise there is the [#Service_Accounts Service Accounts] flow of configuring your application.
+For the different flows of using OAuth2 there are 2 main ways to configure the library. The primary way of configuring your application to use OAuth2 is the [Web/Installed Applications](#WebInstalledApplications). Otherwise there is the [Service Accounts](#ServiceAccounts) flow of configuring your application.
 
-##Web/Installed Applications
+##<a name="WebInstalledApplications"></a>Web/Installed Applications
 
 For general information on the [web application flow](https://developers.google.com/accounts/docs/OAuth2WebServer) or the  installed application flow, please see the [OAuth2 Documentation](https://developers.google.com/accounts/docs/OAuth2InstalledApp).
 
@@ -59,7 +59,7 @@ Provided the configuration file was set up correctly, you will get an authentica
 
 Once you type (or copy) the verification string back to the example, you should see the query result. With this result, you should be able to update your [adwords.properties](https://github.com/googleads/googleads-perl-lib/blob/master/adwords.properties#L64) with the correct `oAuth2RefreshToken`.
 
-##Service Accounts
+##<a name="ServiceAccounts"></a>Service Accounts
 
 For general information on the service accounts flow, please see the [OAuth2 Documentation](https://developers.google.com/accounts/docs/OAuth2ServiceAccount).
 
