@@ -1,5 +1,8 @@
+How to become a contributor and submit patches
+==============================================
+
 Contributor License Agreements
-==============================
+------------------------------
 We'd love to accept your code patches! However, before we can take them, we have to clear a couple of legal hurdles.
 
 Please fill out either the individual or corporate Contributor License Agreement.
@@ -10,7 +13,7 @@ Please fill out either the individual or corporate Contributor License Agreement
 Follow either of the two links above to access the appropriate CLA and instructions for how to sign and return it. Once we receive it, we'll add you to the official list of contributors and be able to accept your patches.
 
 Submitting Patches
-==================
+------------------
 1. Sign a Contributor License Agreement (see above).
 1. Join the API discussion group - [AdWords API](http://groups.google.com/group/adwords-api).
 1. Once done, email the library maintainer and ask him/her to add your email as a contributor to the project.
@@ -22,5 +25,5 @@ Submitting Patches
 1. The library maintainer will then apply the patch, resolve conflicts and make a new release with your changes.
 
 If you can't become a contributor
-=================================
+---------------------------------
 If you can't become a contributor, but wish to share some code that illustrates an issue / shows how an issue may be fixed, then you can attach your changes on the issue tracker. We will use this code to troubleshoot the issue and fix it, but will not use this code in the library unless the steps to submit patches are done.
