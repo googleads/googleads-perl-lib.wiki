@@ -15,14 +15,10 @@ Follow either of the two links above to access the appropriate CLA and instructi
 Submitting Patches
 ------------------
 1. Sign a Contributor License Agreement (see above).
-1. Join the API discussion group - [AdWords API](http://groups.google.com/group/adwords-api).
-1. Once done, email the library maintainer and ask him/her to add your email as a contributor to the project.
+1. Join the [AdWords API discussion group](http://groups.google.com/group/adwords-api).
 1. Create an issue on the library issue tracker if there isn't one already. Use this issue to co-ordinate the changes with the library maintainer.
-1. Work directly in the trunk, and make all your changes in it.
-1. Sign in to <http://codereview.appspot.com> and create a new "Issue". Make sure to use the upload.py tool. Specify the "Issue" number from this client library project Issue Tracker. Unfortunately, the term "Issue" is confusingly used to mean two different things between the code review tool and the Issue Tracker.
-1. Update the code review issue id on the issue discussion thread and ask the library maintainer to review the changes.
-1. Once the review is done, create an svn patch and send it to the library maintainer (or attach that to the issue you created on the library issue tracker.
-1. The library maintainer will then apply the patch, resolve conflicts and make a new release with your changes.
+1. Fork the library, make the changes and send a [pull request](https://help.github.com/articles/using-pull-requests).
+1. The library maintainer will work with you to review and apply the patch.
 
 If you can't become a contributor
 ---------------------------------
