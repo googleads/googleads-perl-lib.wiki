@@ -20,10 +20,15 @@ To take advantage of this feature, retrieve the ReportHandler in your code. See 
  
 Then choose the subroutine that matches how you would like to download the report.
 * As a file where $output_file is the full path to the file location e.g. **/tmp/myreport.csv**:
+
 `my $result = $report_handler->save($output_file);`
+
 * As a string:
+
 `my $result = $report_handler->get_as_string();`
+
 * As a stream:
+
 `  my $final_data = undef;`
   `my $result     = $report_handler->process_contents(`
     `sub {`
