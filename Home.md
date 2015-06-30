@@ -1,7 +1,7 @@
 Welcome to the googleads-perl-lib wiki!
 
 # Download the Perl Client Library
-* Download the latest Perl client library on [Github](https://github.com/googleads/googleads-perl-lib/releases).
+Download the latest Perl client library on [Github](https://github.com/googleads/googleads-perl-lib/releases).
 
 # Make Your First Request
 We have a guide on [Making Your First Request](https://developers.google.com/adwords/api/docs/first-request). Follow the tab labeled **Perl**.
