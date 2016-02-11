@@ -4,9 +4,16 @@ The AdWords [BatchJobService](https://developers.google.com/adwords/api/docs/ref
 
 Perl provides [BatchJobHandler.pm](https://github.com/googleads/googleads-perl-lib/blob/master/lib/Google/Ads/AdWords/Utilities/BatchJobHandler.pm) to interface with the [BatchJobService](https://developers.google.com/adwords/api/docs/reference/latest/BatchJobService). It wrappers all the business logic for uploading operations and downloading results.
 
+`BatchJobHandler.pm` provides these methods:
+* **upload_operations** Upload a list of operations. Use this method if you have a list of operations that you want to sent in one call.
+* **upload_incremental_operations** Upload a list of operations incrementally. Send operations to the upload URL
+as the operations are available. The operations will not be executed until the boolean is set indicating that it's the last request. Use this method if you want to send the operations in batches. For example, you may want to a huge number of keywords. In that case, you may only want to send a few MB worth of operations at a time.
+* **download_response** Returns an object containing the result of the batch job. This is retrieved
+via the download URL provided in the batch job. On failure, a BatchJobHandlerError will be returned.
+
 We have two examples in the client library:
-* `add_complete_campaign_using_batch_job.pl` can be found in the [examples](https://github.com/googleads/googleads-perl-lib/tree/master/examples) under `campaign_management`
-* `add_keywords_using_incremental_batch_job` can be found in the [examples](https://github.com/googleads/googleads-perl-lib/tree/master/examples) under `advanced_operations`
+* `add_complete_campaign_using_batch_job.pl` can be found in the [examples](https://github.com/googleads/googleads-perl-lib/tree/master/examples) under `campaign_management`. This example uses the `upload_operations` and `download_response` methods.
+* `add_keywords_using_incremental_batch_job.pl` can be found in the [examples](https://github.com/googleads/googleads-perl-lib/tree/master/examples) under `advanced_operations`. This example uses the `upload_incremental_operations` and `download_response` methods.
 
 # Page Processor
 
