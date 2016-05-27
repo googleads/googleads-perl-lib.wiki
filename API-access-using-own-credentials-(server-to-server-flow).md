@@ -6,7 +6,7 @@ Follow the steps to generate a **service account ID and a *.p12 file**, then com
 
 > If you're an AdWords user, please note that this flow requires a [Google Apps Domain](https://apps.google.com).
 
-* [AdWords](https://developers.google.com/adwords/api/docs/guides/service-accounts#steps)
+* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#setting_up_service_account_access)
 
 ### Step 2 - Setting up the client library
 
