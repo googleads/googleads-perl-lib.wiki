@@ -4,7 +4,7 @@ This guide will walk you through how to setup OAuth2 for API access on behalf of
 
 Follow the steps for the product you're using to generate a **client ID and secret**, then come back to this page.
 
-* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication)
+* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#webapp)
  * **Note:** For **Application Type** choose **Web application**.
 
 In the place that you generated your credentials, there is a section called **Authorized redirect URIs**. In the OAuth2 web flow process, the user will be redirected to a URI on your web server, where you will need to be listening to intercept a code. Add a URI to the list, and save. 
