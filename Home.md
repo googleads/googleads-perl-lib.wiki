@@ -8,7 +8,7 @@ We have a guide on [Making Your First Request](https://developers.google.com/adw
 
 # Read Documentation
 ## Set up Authentication
-For step by step instructions on setting up authentication in the client library start with [Using OAuth 2.0](https://github.com/googleads/googleads-perl-lib/wiki/Using-OAuth-2.0)
+Need help with OAuth2?
 
 * [API access on behalf of your clients (web flow)](https://github.com/googleads/googleads-perl-lib/wiki/API-access-on-behalf-of-your-clients-(web-flow))
 * [API access using own credentials (installed application flow)](https://github.com/googleads/googleads-perl-lib/wiki/API-access-using-own-credentials-(installed-application-flow))
