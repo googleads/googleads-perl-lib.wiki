@@ -4,7 +4,7 @@ This guide will walk you through how to setup OAuth2 for API access using your o
 
 Follow the steps to generate a **client ID and secret**, then come back to this page.
 
-* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication)
+* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#installed)
 
 ### Step 2 - Setting up the client library
 
