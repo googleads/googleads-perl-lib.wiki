@@ -17,7 +17,7 @@ Follow the steps to generate a **service account ID and a  *.json or *.p12 file*
 Under the **OAuth2** section of your **adwords.properties** file, insert your account delegate email, and path to your JSON file.
 
 ```
-oAuth2ServiceAccountDelegateEmail=INSERT_EMAIL_OF_ACCOUNT_TO_IMPERSONATE_HERE
+oAuth2ServiceAccountDelegateEmailAddress=INSERT_EMAIL_OF_ACCOUNT_TO_IMPERSONATE_HERE
 oAuth2ServiceAccountJSONFile=INSERT_PATH_TO_YOUR_CERTIFICATE_FILE_HERE
 ```
 
@@ -33,6 +33,6 @@ Under the **OAuth2** section of your **adwords.properties** file, insert your ac
 
 ```
 oAuth2ServiceAccountEmailAddress=INSERT_OAUTH_CLIENT_EMAIL_HERE
-oAuth2ServiceAccountDelegateEmail=INSERT_EMAIL_OF_ACCOUNT_TO_IMPERSONATE_HERE
+oAuth2ServiceAccountDelegateEmailAddress=INSERT_EMAIL_OF_ACCOUNT_TO_IMPERSONATE_HERE
 oAuth2ServiceAccountPEMFile=INSERT_PATH_TO_YOUR_CERTIFICATE_FILE_HERE
 ```
