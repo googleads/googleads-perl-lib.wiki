@@ -1,6 +1,6 @@
 # Batch Job Handler
 
-The AdWords [BatchJobService](https://developers.google.com/adwords/api/docs/reference/latest/BatchJobService) schedules large batches of updates to your AdWords campaigns as asynchronous mutate jobs, and retrieves the status, results or statistics of your recent jobs. Check out the [Batch Processing guide](https://developers.google.com/adwords/api/docs/guides/batch-jobs) for more information on the kinds of operations that can be uploaded in bulk. 
+The AdWords API [BatchJobService](https://developers.google.com/adwords/api/docs/reference/latest/BatchJobService) schedules large batches of updates to your Google Ads campaigns as asynchronous mutate jobs, and retrieves the status, results or statistics of your recent jobs. Check out the [Batch Processing guide](https://developers.google.com/adwords/api/docs/guides/batch-jobs) for more information on the kinds of operations that can be uploaded in bulk. 
 
 Perl provides [BatchJobHandler.pm](https://github.com/googleads/googleads-perl-lib/blob/master/lib/Google/Ads/AdWords/Utilities/BatchJobHandler.pm) to interface with the [BatchJobService](https://developers.google.com/adwords/api/docs/reference/latest/BatchJobService). It wrappers all the business logic for uploading operations and downloading results.
 
