@@ -4,7 +4,7 @@ This guide will walk you through how to setup OAuth2 for API access using your o
 
 Follow the steps to generate a **client ID and secret**, then come back to this page.
 
-* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#installed)
+* [Google Ads](https://developers.google.com/adwords/api/docs/guides/authentication#installed)
 
 ### Step 2 - Setting up the client library
 
@@ -17,7 +17,7 @@ Follow the steps to generate a **client ID and secret**, then come back to this 
 
 * In a terminal, navigate to the directory of the **examples/oauth/generate_offline_credentials.pl** example. 
 
-  * [AdWords generate_offline_credentials.pl](https://github.com/googleads/googleads-perl-lib/tree/master/examples/oauth/generate_offline_credentials.pl)
+  * [Google Ads generate_offline_credentials.pl](https://github.com/googleads/googleads-perl-lib/tree/master/examples/oauth/generate_offline_credentials.pl)
 
 * Run this example via the command line.
 
@@ -25,11 +25,11 @@ Follow the steps to generate a **client ID and secret**, then come back to this 
 
   ```
   $ perl generate_offline_credentials.pl
-  Log in to your AdWords account and open the following URL:
+  Log in to your Google Ads account and open the following URL:
   https://accounts.google.com/o/oauth2/authresponse_type=code&client_id=****&redirect_uri=****&scope=****&access_type=offline
   ```
 
-* The example will prompt you to visit a URL where you will need to allow the OAuth2 credentials to access your AdWords network on your behalf. Navigate to the URL in a private browser session or an incognito window. Log in with the same Google account you use to access AdWords. Click **Allow** on the OAuth2 consent screen.
+* The example will prompt you to visit a URL where you will need to allow the OAuth2 credentials to access your Google Ads network on your behalf. Navigate to the URL in a private browser session or an incognito window. Log in with the same Google account you use to access Google Ads. Click **Allow** on the OAuth2 consent screen.
 
   ![Consent screen allow](https://developers.google.com/ads/images/oauth2-consent-allow.png)
 
