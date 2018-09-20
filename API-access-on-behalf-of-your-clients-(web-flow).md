@@ -4,14 +4,14 @@ This guide will walk you through how to setup OAuth2 for API access on behalf of
 
 Follow the steps for the product you're using to generate a **client ID and secret**, then come back to this page.
 
-* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#webapp)
+* [Google Ads](https://developers.google.com/adwords/api/docs/guides/authentication#webapp)
  * **Note:** For **Application Type** choose **Web application**.
 
 In the place that you generated your credentials, there is a section called **Authorized redirect URIs**. In the OAuth2 web flow process, the user will be redirected to a URI on your web server, where you will need to be listening to intercept a code. Add a URI to the list, and save. 
 
 ### Step 2 - Setting up the client library
 
-The Perl library has a full example called [authenticate_with_web_flow.pl](https://github.com/googleads/googleads-perl-lib/tree/master/examples/oauth/authenticate_with_web_flow.pl) that shows how to spin up a web server that can log in an AdWords user. 
+The Perl library has a full example called [authenticate_with_web_flow.pl](https://github.com/googleads/googleads-perl-lib/tree/master/examples/oauth/authenticate_with_web_flow.pl) that shows how to spin up a web server that can log in an Google Ads user. 
 
 * Under the **OAuth2** section of your `adwords.properties` file, insert your client ID and secret. Enter the same redirect URI that you added in the previous step.
 
@@ -26,7 +26,7 @@ In the example, the redirect URI is `http://<server>:8080/login-complete` where 
 * To use the example:
  * Start the script, and make note of the PID of the web server.
  * Open a web browser to http://localhost:8080/login
- * Follow the prompts using the email address of the AdWords account where you want to allow access.
+ * Follow the prompts using the email address of the Google Ads account where you want to allow access.
 
   ![Consent screen allow](https://developers.google.com/ads/images/oauth2-consent-allow.png)
 
